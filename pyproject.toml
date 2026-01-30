@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realitysync"
+version = "1.0.0"
+description = "Human-in-the-Loop web debugging tool for Claude Code"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "RDXL Team"}
+]
+dependencies = [
+    "playwright>=1.40.0",
+    "pydantic>=2.5.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+realitysync = "realitysync.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["realitysync*"]
