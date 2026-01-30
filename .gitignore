@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# RealitySync Output
+output/
+capture/videos/
+capture/screenshots/
+*.mp4
+*.webm
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.lock
+
+# Coverage
+.coverage
+htmlcov/

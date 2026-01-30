@@ -1,0 +1,13 @@
+# RealitySync Debugger - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+playwright>=1.40.0          # Browser automation with video recording
+pydantic>=2.5.0            # Data validation and serialization
+click>=8.1.0               # CLI framework
+rich>=13.0.0               # Beautiful terminal output
+
+# Optional but recommended
+# These are included with playwright
+# greenlet
+# pyee
